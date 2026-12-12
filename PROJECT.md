@@ -1,4 +1,4 @@
 
 Назва: Git Lab Project (Kulomin Nikita)
 
-   Група: z-41
+   Група: З-41
